@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal-v3.gif" alt="Animated terminal. An ASCII robot arm waves while a prompt types: whoami, Kazy, CS student at Exeter, from Kazakhstan. Robots on weeknights, hackathons on weekends. robot learning, startups, research." width="760" />
+  <img src="assets/terminal-v4.gif" alt="Animated terminal. An SO-101-style arm does a small pick-and-place while a prompt types: whoami, Kazy, CS student at Exeter, from Kazakhstan. Robots on weeknights, hackathons on weekends. robot learning, startups, research." width="760" />
 </p>
 
 <p align="center">
