@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/terminal.gif" alt="Animated terminal. An ASCII robot arm waves while a prompt types: whoami, Kazy, CS student at Exeter, from Kazakhstan. Robots on weeknights, hackathons on weekends. Seeking robotics and robot learning internships." width="760" />
+  <img src="assets/terminal.gif" alt="Animated terminal. An ASCII robot arm waves while a prompt types: whoami, Kazy, CS student at Exeter, from Kazakhstan. Robots on weeknights, hackathons on weekends. Building robots, learning robot policies." width="760" />
 </p>
 
 <p align="center">
-  <b>Hi, I'm Kazy from Kazakhstan 🇰🇿. I'm looking for robotics and robot learning internships.</b>
+  <b>Hi, I'm Kazy from Kazakhstan 🇰🇿. Building robots and learning robot policies. Open to chatting about robotics and robot learning.</b>
 </p>
 
 <p align="center">
